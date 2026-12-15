@@ -8,8 +8,8 @@ Files:
 - script.js         Opening card, petals, countdown, calendar download, music, share,
                     WhatsApp wishes and the "Contact Us" button
 - og-preview.jpg    Image shown when the link is shared on WhatsApp and other apps
-- wedding_nasheed.mp3  Background music: original soft Hijaz-maqam instrumental
-                       (oud-style melody over a quiet drone, no vocals or drums, ~1 min loop)
+- wedding_nasheed.mp3  Background music: "Wedding Romantic" by AtlasAudio (Pixabay),
+                       instrumental, 2:29, loops
 
 Run locally:
   python3 -m http.server 8000
