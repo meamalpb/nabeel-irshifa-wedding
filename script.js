@@ -184,7 +184,7 @@ function toast(msg) {
 function startPetals() {
   if (reduceMotion) return;
   const c = $("#petals"), ctx = c.getContext("2d");
-  const colors = ["#9cc7c1", "#bcdad5", "#7fb3ac", "#d9c9a8"];
+  const colors = ["#dcc79c", "#ece0c4", "#c9aa6c", "#b9c4da"];
   let w, h, dpr;
   const resize = () => {
     dpr = Math.min(devicePixelRatio || 1, 2);
