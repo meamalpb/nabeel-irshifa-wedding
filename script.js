@@ -1,14 +1,14 @@
 // ============================================================
 //  Wedding details — edit here
 // ============================================================
-// Wedding date: 20 January 2027, 11:00 AM India Standard Time
-const weddingDate = new Date("2027-01-20T11:00:00+05:30");
+// Wedding reception: Friday 22 January 2027, 11:00 AM India Standard Time
+const weddingDate = new Date("2027-01-22T11:00:00+05:30");
 
 // Family WhatsApp number in international format, without + or spaces
 // (India: 91XXXXXXXXXX). Wishes and "Contact Us" use this number.
 const WHATSAPP_NUMBER = "ADD_WHATSAPP_NUMBER";
 
-const COUPLE = "Mohammed Irfan & Fathima Shahza MK";
+const COUPLE = "Nabeel K & Irshifa NP";
 // ============================================================
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -121,19 +121,19 @@ updateCountdown();
 // ---------- add to calendar (.ics generated in the browser) ----------
 $("#calendarBtn").addEventListener("click", () => {
   const ics = [
-    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Irfan & Shahza Wedding//EN", "CALSCALE:GREGORIAN",
+    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Nabeel & Irshifa Wedding//EN", "CALSCALE:GREGORIAN",
     "BEGIN:VEVENT",
-    "UID:irfan-shahza-wedding-20270120@invitation",
+    "UID:nabeel-irshifa-wedding-20270122@invitation",
     "DTSTAMP:20261201T000000Z",
-    "DTSTART:20270120T053000Z",
-    "DTEND:20270120T090000Z",
-    "SUMMARY:Wedding celebration - Mohammed Irfan & Fathima Shahza",
-    "LOCATION:Hayath Convention Center\\, Cherummuku\\, Kerala",
-    "DESCRIPTION:Wedding celebration of Mohammed Irfan and Fathima Shahza MK.",
+    "DTSTART:20270122T053000Z",
+    "DTEND:20270122T090000Z",
+    "SUMMARY:Wedding reception - Nabeel & Irshifa",
+    "LOCATION:Parappan Square\\, Venniyoor",
+    "DESCRIPTION:Wedding reception of Nabeel K and Irshifa NP.",
     "END:VEVENT", "END:VCALENDAR"
   ].join("\r\n");
   const url = URL.createObjectURL(new Blob([ics], { type: "text/calendar;charset=utf-8" }));
-  const a = Object.assign(document.createElement("a"), { href: url, download: "irfan-shahza-wedding.ics" });
+  const a = Object.assign(document.createElement("a"), { href: url, download: "nabeel-irshifa-wedding.ics" });
   document.body.append(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
   toast("Calendar invite downloaded");
@@ -153,14 +153,14 @@ $("#wishForm").addEventListener("submit", e => {
 
 if (hasNumber) {
   $("#contactBlock").hidden = false;
-  $("#contactBtn").href = waLink(`Assalamu alaikum! I have a question about the wedding of ${COUPLE}.`);
+  $("#contactBtn").href = waLink(`Assalamu alaikum! I have a question about the wedding reception of ${COUPLE}.`);
 }
 
 // ---------- share ----------
 $("#shareBtn").addEventListener("click", async () => {
   const data = {
-    title: "Mohammed Irfan & Fathima Shahza · Wedding Invitation",
-    text: "You are warmly invited to the wedding of Mohammed Irfan & Fathima Shahza — Wednesday, 20 January 2027.",
+    title: "Nabeel & Irshifa · Wedding Reception",
+    text: "You are warmly invited to the wedding reception of Nabeel & Irshifa — Friday, 22 January 2027, Parappan Square, Venniyoor.",
     url: location.href
   };
   try {
