@@ -1,8 +1,8 @@
 // ============================================================
 //  Wedding details — edit here
 // ============================================================
-// Wedding reception: Friday 22 January 2027, 11:00 AM India Standard Time
-const weddingDate = new Date("2027-01-22T11:00:00+05:30");
+// Wedding reception: Friday 22 January 2027, 5:00 PM India Standard Time
+const weddingDate = new Date("2027-01-22T17:00:00+05:30");
 
 // Family WhatsApp number in international format, without + or spaces
 // (India: 91XXXXXXXXXX). Wishes and "Contact Us" use this number.
@@ -125,8 +125,8 @@ $("#calendarBtn").addEventListener("click", () => {
     "BEGIN:VEVENT",
     "UID:nabeel-irshifa-wedding-20270122@invitation",
     "DTSTAMP:20261201T000000Z",
-    "DTSTART:20270122T053000Z",
-    "DTEND:20270122T090000Z",
+    "DTSTART:20270122T113000Z",
+    "DTEND:20270122T153000Z",
     "SUMMARY:Wedding reception - Nabeel & Irshifa",
     "LOCATION:Parappan Square\\, Venniyoor",
     "DESCRIPTION:Wedding reception of Nabeel K and Irshifa NP.",
