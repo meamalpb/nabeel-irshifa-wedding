@@ -7,7 +7,7 @@ Files:
 - style.css         Layout, colors, typography and responsive styles
 - script.js         Opening card, petals, countdown, calendar download, music, share,
                     WhatsApp wishes and the "Contact Us" button
-- og-preview.jpg    Image shown when the link is shared on WhatsApp and other apps
+- og-preview-navy-5pm.jpg  Image shown when the link is shared on WhatsApp and other apps
 - wedding_nasheed.mp3  Background music: "Wedding Romantic" by AtlasAudio (Pixabay),
                        instrumental, 2:29, loops
 
